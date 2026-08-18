@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Juan David | Frontend Developer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- blobs decorativos de fondo, animados y con parallax por JS -->
+  <div class="bg-blobs" aria-hidden="true">
+    <div class="blob-parallax" data-speed="0.06"><div class="blob blob-1"></div></div>
+    <div class="blob-parallax" data-speed="0.09"><div class="blob blob-2"></div></div>
+    <div class="blob-parallax" data-speed="0.12"><div class="blob blob-3"></div></div>
+  </div>
+
+  <header class="navbar">
+    <nav class="glass navbar-inner">
+      <a href="#home" class="logo">JD.</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+      </ul>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema" title="Cambiar tema claro/oscuro">
+        <span class="theme-icon" id="theme-icon">🌙</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section hero">
+      <div class="glass hero-card reveal">
+        <p class="hero-kicker">Hola, soy</p>
+        <h1 class="hero-title">Juan David</h1>
+        <h2 class="hero-subtitle">Frontend Developer</h2>
+        <p class="hero-text">
+          Construyo interfaces limpias, rápidas y con atención al detalle.
+          Este es mi portafolio, hecho 100% con HTML, CSS y JS sin frameworks.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">Ver proyectos</a>
+          <a href="#about" class="btn btn-ghost">Sobre mí</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about">
+      <div class="glass about-card reveal">
+        <h2 class="section-title">About</h2>
+        <p class="about-text">
+          Placeholder de biografía. Aquí va una breve historia sobre experiencia,
+          intereses y stack tecnológico favorito. Texto de ejemplo pensado para
+          reemplazarse fácilmente con información real más adelante.
+        </p>
+        <ul class="about-tags">
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>UI/UX</li>
+          <li>Accesibilidad</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section projects">
+      <h2 class="section-title reveal">Projects</h2>
+      <div id="projects-grid" class="projects-grid">
+        <!-- las project cards se generan dinámicamente desde script.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Juan David — hecho con HTML, CSS y JS puro.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
